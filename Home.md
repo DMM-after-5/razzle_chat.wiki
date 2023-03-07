@@ -18,16 +18,21 @@
 ## 導入ツール
 
 Gem：
-- [Rubocop](https://qiita.com/mr0216/items/38465a8bd0210c1eeb4c)：Rubyのコードチェック
-- [bullet](https://techtechmedia.com/nplusone_query-bullet-rails/)：N+1問題をアラート表示
-- [dotenv-rails](https://pikawaka.com/rails/dotenv-rails)：環境変数
-- kaminari：[無限スクロール](https://qiita.com/gyu_outputs/items/a4624b03939831831f81)用
-- [haml-rails](https://pikawaka.com/rails/haml)：Viewの開発効率向上
-- erb2haml：erbからhamlへ変換
+- [x] [Rubocop](https://qiita.com/mr0216/items/38465a8bd0210c1eeb4c)：Rubyのコードチェック
+- [x] [bullet](https://techtechmedia.com/nplusone_query-bullet-rails/)：N+1問題をアラート表示
+- [x] [dotenv-rails](https://pikawaka.com/rails/dotenv-rails)：環境変数
+- [x] kaminari：[無限スクロール](https://qiita.com/gyu_outputs/items/a4624b03939831831f81)用
+- [x] [haml-rails](https://pikawaka.com/rails/haml)：Viewの開発効率向上
+- [x] erb2haml：erbからhamlへ変換
+- [x] RSpec：テスト用
+- [x] enum_help：ステータスを扱うようになるかもしれないので一応入れた。
+- [x] image_processing：画像処理（サイズ変更）するためのGem
 
 yarn：
-- Bootstrap：レイアウトの開発効率向上
-- [ngrok](https://senrenseyo.com/20211116/rails6-cloud9-ngrok/)：お互いのチャット画面をリアルタイムで確認
+- [x] Bootstrap：レイアウトの開発効率向上
+- [x] [ngrok](https://senrenseyo.com/20211116/rails6-cloud9-ngrok/)：お互いのチャット画面をリアルタイムで確認
 
 その他：
-- Active Storage ?
+- [x] Active Storage(Rails)：画像を扱えるようにする
+- [ ] Action Cable(Rails)：Rails標準の双方向通信機能。チャット画面に使用。
+- [ ] ngrok（Cloud 9）：IPアドレスを作って同時ログインできるようにする。チャット画面の挙動を確認するために使用
